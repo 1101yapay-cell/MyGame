@@ -11,6 +11,7 @@ public class AudioMgr : MonoBehaviour
         if (GameDB.Audio == null)
         {
             GameDB.Audio = this;   //連動自己
+            AudioSource = GetComponent<AudioSource>(); //自己抓AudioSource原件來用
             DontDestroyOnLoad(this.gameObject); //禁止銷毀
         }
         else  //否則表示 AudioMgr 已經存在
@@ -28,6 +29,17 @@ public class AudioMgr : MonoBehaviour
     {
          
     }
+   
+    public void Play(AudioClip clip)
+    {
+        AudioSource.PlayOneShot(clip);
+    }
+     
+    public void SetVolume(float volume)
+    {
+        AudioSource.volume = volume;
+    }
+    
 }
 
 

@@ -1017,7 +1017,6 @@ MonoBehaviour:
   targetScore: 4
   "\u6536\u96C6\u97F3\u6548": {fileID: 8300000, guid: 7a57ce609eb317b4da91254c774db74a, type: 3}
   "Win\u97F3\u6548": {fileID: 8300000, guid: 59e6b887d6aab99488fd2872c94d60bd, type: 3}
-  AudioSource: {fileID: 930687896}
 --- !u!82 &930687896
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1029,7 +1028,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d9ec2a13f368cc74eb7bd3712f29b412, type: 3}
+  m_Resource: {fileID: 8300000, guid: c61c5add49ca0f640904bcfbe2096774, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.8
   m_Pitch: 1

@@ -1347,9 +1347,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   speed: 10
-  scoreText: {fileID: 2018224878}
-  WinPanel: {fileID: 357037467}
-  targetScore: 4
   "\u6536\u96C6\u97F3\u6548": {fileID: 8300000, guid: 7a57ce609eb317b4da91254c774db74a, type: 3}
   "Win\u97F3\u6548": {fileID: 8300000, guid: 59e6b887d6aab99488fd2872c94d60bd, type: 3}
 --- !u!1 &961739749
@@ -2728,7 +2725,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1948070053}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -2750,6 +2747,8 @@ MonoBehaviour:
   btnMain: {fileID: 1987225511}
   btnRestart: {fileID: 1029336960}
   btnBackToMenu: {fileID: 585952662}
+  scoreText: {fileID: 2018224878}
+  winPanel: {fileID: 357037467}
 --- !u!1 &1987225510
 GameObject:
   m_ObjectHideFlags: 0
@@ -2896,7 +2895,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2018224876}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
